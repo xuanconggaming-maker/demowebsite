@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tìm hiểu HTML và CSS - Học Thiết Kế Web</title>
+    <style>
+      /* CSS nội bộ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        line-height: 1.8;
+        background: #f8f9fa;
+        color: #333;
+      }
+
+      /* Header đồng nhất hệ thống */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 28px;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #b50d0d;
+        font-size: 30px;
+        border-bottom: 2px solid #b50d0d;
+        padding-bottom: 10px;
+        margin-top: 30px;
+      }
+
+      h2:first-of-type {
+        margin-top: 0;
+      }
+
+      h3 {
+        color: #000063;
+        margin-top: 25px;
+        font-size: 22px;
+      }
+
+      .section-box {
+        background: #fffcfc;
+        border: 1px solid #ffebeb;
+        padding: 25px;
+        border-radius: 8px;
+        margin: 20px 0;
+      }
+
+      ul li {
+        margin-bottom: 10px;
+      }
+
+      /* Nút điều hướng */
+      .btn-nav {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 12px 30px;
+        background: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn-nav:hover {
+        background: #000;
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>HỌC THIẾT KẾ WEB</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h1>Hiểu HTML & CSS là gì</h1>
+
+      <h2>1. HTML và vai trò trong lập trình web</h2>
+      <div class="section-box">
+        <p>
+          <strong>HTML (HyperText Markup Language)</strong> là ngôn ngữ đánh dấu
+          siêu văn bản, mang tính nền tảng để tạo và cấu trúc các trang
+          web[cite: 24, 26]. HTML sử dụng các thẻ và phần tử để xác định nội
+          dung trang web.
+        </p>
+        <p><strong>Vai trò chính:</strong></p>
+        <ul>
+          <li>
+            <strong>Xác định cấu trúc:</strong> Phân chia nội dung thành
+            heading, paragraph, list, table, image...[cite: 27, 28].
+          </li>
+          <li>
+            <strong>Định dạng nội dung:</strong> Giúp trình duyệt hiển thị font
+            chữ, màu sắc, kích thước chính xác[cite: 33, 35].
+          </li>
+          <li>
+            <strong>Tạo liên kết:</strong> Kết nối các trang web thông qua thẻ
+            liên kết.
+          </li>
+          <li>
+            <strong>Tích hợp yếu tố khác:</strong> Chèn JavaScript, CSS, media
+            player giúp trang sinh động hơn[cite: 39, 102].
+          </li>
+        </ul>
+      </div>
+
+      <h2>2. CSS và vai trò trong lập trình web</h2>
+      <div class="section-box">
+        <p>
+          <strong>CSS (Cascading Style Sheets)</strong> là ngôn ngữ biểu định
+          kiểu, dùng để định dạng và trang trí cho trang web[cite: 30, 34].
+        </p>
+        <p>
+          <strong>Cách chèn CSS:</strong> Có 3 cách chính là CSS nội tuyến
+          (Inline), CSS nội bộ (Internal) và CSS bên ngoài (External).
+        </p>
+        <p><strong>Vai trò chính:</strong></p>
+        <ul>
+          <li>
+            <strong>Định dạng và trình bày:</strong> Kiểm soát diện mạo (màu
+            sắc, vị trí, kích thước) của các phần tử HTML.
+          </li>
+          <li>
+            <strong>Tăng khả năng truy cập:</strong> Cải thiện trải nghiệm cho
+            người dùng có khiếm khuyết thị giác hoặc vận động.
+          </li>
+        </ul>
+      </div>
+
+      <h2>3. Mối quan hệ giữa HTML và CSS</h2>
+      <p>
+        HTML và CSS có mối quan hệ tương hỗ: HTML đóng vai trò là
+        <strong>xương sống</strong> của nội dung, trong khi CSS chịu trách nhiệm
+        <strong>tạo kiểu</strong> và chuyển đổi những tài liệu đơn giản thành
+        một trang web có thẩm mỹ cao[cite: 15, 35].
+      </p>
+
+      <a href="index.html" class="btn-nav">← Quay lại Bài thực hành Layout</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

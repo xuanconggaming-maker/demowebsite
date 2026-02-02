@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JavaScript - Học Thiết Kế Web</title>
+    <style>
+      /* CSS nội bộ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial";
+        background: #fdfdfd;
+        color: #333;
+      }
+
+      /* Header đồng bộ với toàn hệ thống */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #b50d0d;
+        border-bottom: 2px dashed #b50d0d;
+        padding-bottom: 10px;
+      }
+
+      .content-flex {
+        display: flex;
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .text-info {
+        flex: 1.5;
+      }
+
+      .img-js {
+        flex: 1;
+      }
+
+      .img-js img {
+        width: 100%;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+      }
+
+      /* Footer */
+      .footer {
+        background: #b50d0d;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+
+      .code-box {
+        background: #272822;
+        color: #f8f8f2;
+        padding: 15px;
+        border-radius: 5px;
+        font-family: "Courier New", Courier, monospace;
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>HỌC THIẾT KẾ WEB</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>Giới thiệu JavaScript</h2>
+      <div class="content-flex">
+        <div class="text-info">
+          <p>
+            <strong>JavaScript</strong> là một ngôn ngữ lập trình được sử dụng
+            trong việc phát triển các ứng dụng web.
+          </p>
+          <p>Vai trò chính của JavaScript là giúp trang web có thể:</p>
+          <ul>
+            <li>Tạo ra các tương tác động với người dùng.</li>
+            <li>Tạo các hiệu ứng chuyển động sinh động trên trang web.</li>
+            <li>Xử lý dữ liệu và logic ngay trên trình duyệt.</li>
+          </ul>
+          <div class="code-box">
+            alert('Chào mừng bạn đến với JavaScript!');
+          </div>
+          <p>
+            Kết hợp cùng HTML và CSS, JavaScript hoàn thiện "bộ ba quyền lực" để
+            tạo nên một website chuyên nghiệp.
+          </p>
+        </div>
+        <div class="img-js">
+          <img src="image/p-80-java.webp" alt="JavaScript Logo" />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

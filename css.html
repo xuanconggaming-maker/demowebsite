@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Căn Bản - Học Thiết Kế Web</title>
+    <style>
+      /* Toàn bộ CSS được để trong này */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial";
+        background: #f9f9f9;
+        color: #333;
+      }
+
+      /* Header đồng nhất với hệ thống trang của bạn */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #b50d0d;
+        border-left: 5px solid #b50d0d;
+        padding-left: 15px;
+        margin-bottom: 25px;
+      }
+
+      .content-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        align-items: start;
+      }
+
+      .info-text p {
+        margin-bottom: 15px;
+        text-align: justify;
+      }
+
+      /* Minh họa CSS Box Model */
+      .box-demo {
+        background: #eee;
+        padding: 20px;
+        border: 2px dashed #b50d0d;
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .img-box img {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+
+      .btn-action {
+        display: inline-block;
+        padding: 10px 25px;
+        background: #b50d0d;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>HỌC THIẾT KẾ WEB</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>Giới thiệu về CSS (Cascading Style Sheets)</h2>
+      <div class="content-layout">
+        <div class="info-text">
+          <p>CSS giúp trang web trở nên trực quan và đẹp mắt hơn[cite: 34].</p>
+          <p>
+            Nội dung bao gồm việc tùy chỉnh màu sắc, font chữ, căn lề và thiết
+            lập bố cục cơ bản cho website[cite: 35].
+          </p>
+          <p><strong>Lợi ích của CSS:</strong></p>
+          <ul>
+            <li>Tách biệt nội dung (HTML) và giao diện (CSS).</li>
+            <li>
+              Tiết kiệm thời gian thiết kế bằng cách áp dụng một kiểu cho nhiều
+              trang.
+            </li>
+            <li>Tạo ra các hiệu ứng di chuột (hover) sinh động.</li>
+          </ul>
+          <div class="box-demo">Đây là một ví dụ về Box Model trong CSS.</div>
+          <a href="index.html" class="btn-action">Xem ví dụ thực hành CSS</a>
+        </div>
+        <div class="img-box">
+          <img src="image/CSS3_logo_and_wordmark.svg.png" alt="Minh họa CSS" />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trang Chủ - Website Của Tôi</title>
+    <style>
+      /* CSS nội bộ để bạn không cần file rời */
+      body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        font-family: "Arial";
+      }
+
+      /* Header & Menu */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d; /* Màu đỏ chủ đạo từ bài thực hành */
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        font-size: 16px;
+        color: #ffffff;
+        padding: 10px 15px;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Thân trang */
+      .hero {
+        width: 1000px;
+        margin: 80px auto;
+        text-align: center;
+      }
+
+      .hero h2 {
+        font-size: 45px;
+        color: #b50d0d;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 18px;
+        color: #555;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 0 auto 30px;
+      }
+
+      /* Nút bấm liên kết */
+      .btn-start {
+        display: inline-block;
+        padding: 15px 40px;
+        background-color: #b50d0d;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 30px;
+        font-size: 18px;
+        transition: transform 0.2s;
+      }
+
+      .btn-start:hover {
+        transform: scale(1.05);
+        background-color: #690606;
+      }
+
+      /* Footer */
+      .footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        height: 60px;
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>MY WEBSITE</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài thực hành số 2</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h2>Chào mừng bạn đến với không gian học tập!</h2>
+      <p>
+        Đây là trang chủ đơn giản giúp mình quản lý các bài tập thiết kế web.
+        Bạn có thể bấm vào nút bên dưới hoặc menu phía trên để xem chi tiết bài
+        thực hành về HTML và CSS.
+      </p>
+      <a href="index.html" class="btn-start">Bắt đầu xem bài học</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

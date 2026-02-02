@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Thiết kế Web là gì? - Học Thiết Kế Web</title>
+    <style>
+      /* CSS nội bộ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        line-height: 1.8;
+        background: #fdfdfd;
+        color: #333;
+      }
+
+      /* Header đồng nhất hệ thống */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 28px;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #b50d0d;
+        font-size: 30px;
+        border-bottom: 2px solid #b50d0d;
+        padding-bottom: 10px;
+        margin-top: 30px;
+      }
+
+      .process-box {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        background: #fffcfc;
+        border: 1px solid #ffebeb;
+        padding: 30px;
+        border-radius: 8px;
+        margin: 25px 0;
+      }
+
+      .text-content {
+        flex: 2;
+      }
+
+      .btn-nav {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 12px 30px;
+        background: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn-nav:hover {
+        background: #000;
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 60px;
+      }
+
+      .highlight-text {
+        color: #b50d0d;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>HỌC THIẾT KẾ WEB</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="thiet-ke-web.html">Thiết kế Web</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h1>Khái niệm về Thiết kế Web</h1>
+
+      <div class="process-box">
+        <div class="text-content">
+          <p>
+            <span class="highlight-text">Thiết kế web (web design)</span> là quá
+            trình tạo ra một website hoàn chỉnh dựa trên ý tưởng và nhu cầu của
+            khách hàng.
+          </p>
+          <p>
+            Quá trình này không chỉ đơn thuần là vẽ giao diện mà còn bao gồm sự
+            phối hợp nhịp nhàng giữa các khâu thiết kế (UI/UX), lập trình
+            (Frontend/Backend) và nhiều bộ phận kỹ thuật khác nhằm xây dựng giao
+            diện và chức năng phù hợp.
+          </p>
+        </div>
+      </div>
+
+      <h2>Yếu tố quan trọng trong Thiết kế Web</h2>
+      <ul>
+        <li>
+          <strong>Giao diện (UI):</strong> Phải đẹp mắt, đồng nhất về màu sắc và
+          font chữ[cite: 34, 35].
+        </li>
+        <li>
+          <strong>Trải nghiệm (UX):</strong> Đảm bảo người dùng dễ dàng di
+          chuyển và tìm kiếm thông tin[cite: 147, 148].
+        </li>
+        <li>
+          <strong>Chức năng:</strong> Các khối chức năng hoạt động ổn định và
+          chính xác trên trình duyệt[cite: 16, 39].
+        </li>
+        <li>
+          <strong>Tổ chức nội dung:</strong> Sắp xếp bài viết và hình ảnh một
+          cách khoa học[cite: 28, 148].
+        </li>
+      </ul>
+
+      <a href="index.html" class="btn-nav"
+        >← Xem Bài thực hành tổ chức bố cục</a
+      >
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

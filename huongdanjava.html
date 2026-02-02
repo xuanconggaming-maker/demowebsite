@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tìm hiểu JavaScript - Học Thiết Kế Web</title>
+    <style>
+      /* CSS nội bộ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        line-height: 1.8;
+        background: #f8f9fa;
+        color: #333;
+      }
+
+      /* Header đồng nhất hệ thống */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 28px;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #b50d0d;
+        font-size: 26px;
+        border-left: 5px solid #b50d0d;
+        padding-left: 15px;
+        margin-top: 35px;
+      }
+
+      h2:first-of-type {
+        margin-top: 0;
+      }
+
+      .section-box {
+        background: #fffcfc;
+        border: 1px solid #ffebeb;
+        padding: 25px;
+        border-radius: 8px;
+        margin: 20px 0;
+      }
+
+      .highlight-box {
+        background: #e9ecef;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 20px 0;
+        border: 1px solid #dee2e6;
+      }
+
+      ul li {
+        margin-bottom: 8px;
+      }
+
+      .btn-nav {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 12px 30px;
+        background: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn-nav:hover {
+        background: #000;
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 60px;
+      }
+
+      code {
+        background: #f1f1f1;
+        padding: 2px 5px;
+        border-radius: 3px;
+        color: #c7254e;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>HỌC THIẾT KẾ WEB</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h1>JavaScript là gì?</h1>
+      <p>
+        <strong>JavaScript (JS)</strong> là một ngôn ngữ lập trình mạnh mẽ, được
+        sử dụng rộng rãi để phát triển các ứng dụng web tương tác. Nó cho phép
+        bạn thêm các hiệu ứng động, xử lý dữ liệu người dùng và tạo ra những
+        trải nghiệm mượt mà.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Định nghĩa:</strong> JavaScript là ngôn ngữ lập trình bậc cao
+        phổ biến, được tích hợp và nhúng vào HTML giúp website trở nên sống động
+        hơn. JS thực thi ở phía người dùng (Client-Side) cũng như phía máy chủ
+        (Nodejs) để tạo ra các trang web động.
+      </div>
+
+      <h2>Vai trò và Ứng dụng của JavaScript</h2>
+      <div class="section-box">
+        <ul>
+          <li>
+            <strong>Thay đổi nội dung:</strong> Có thể sửa đổi nội dung văn bản
+            và các thẻ HTML trực tiếp[cite: 39].
+          </li>
+          <li>
+            <strong>Thay đổi CSS:</strong> Cập nhật kiểu dáng, màu sắc và
+            ẩn/hiện các phần tử ngay lập tức[cite: 39].
+          </li>
+          <li>
+            <strong>Giảm tải máy chủ:</strong> Xử lý dữ liệu ngay trên trình
+            duyệt giúp tăng tốc độ phản hồi.
+          </li>
+          <li>
+            <strong>Đa nền tảng:</strong> Chạy được trên hầu hết các trình duyệt
+            hiện đại như Chrome, Safari, Firefox.
+          </li>
+        </ul>
+      </div>
+
+      <h2>Kiến thức cơ bản cho lập trình viên</h2>
+      <div class="section-box">
+        <h3>Các kiểu dữ liệu quan trọng:</h3>
+        <p>
+          Trong JavaScript, bạn cần nắm vững: <code>Variables</code> (Biến),
+          <code>Numbers</code>, <code>Strings</code>, <code>Objects</code>,
+          <code>Arrays</code>, và <code>Functions</code>.
+        </p>
+
+        <h3>Cách nhúng JavaScript vào website:</h3>
+        <ul>
+          <li>
+            <strong>Internal:</strong> Viết trực tiếp trong thẻ
+            <code>&lt;script&gt;</code> tại file HTML.
+          </li>
+          <li>
+            <strong>External:</strong> Tham chiếu qua tệp rời có đuôi
+            <code>.js</code>.
+          </li>
+          <li>
+            <strong>Inline:</strong> Viết trực tiếp vào thuộc tính của thẻ HTML
+            (ví dụ: onclick).
+          </li>
+        </ul>
+      </div>
+
+      <h2>Ưu điểm và Nhược điểm</h2>
+      <div class="content-flex" style="display: flex; gap: 20px">
+        <div
+          style="
+            flex: 1;
+            background: #e7f3e7;
+            padding: 15px;
+            border-radius: 8px;
+          "
+        >
+          <strong>Ưu điểm:</strong> Dễ học, không phụ thuộc nền tảng, cải thiện
+          giao diện người dùng, hỗ trợ đồng thời nhiều tác vụ.
+        </div>
+        <div
+          style="
+            flex: 1;
+            background: #fdf2f2;
+            padding: 15px;
+            border-radius: 8px;
+          "
+        >
+          <strong>Nhược điểm:</strong> Có thể bị khai thác bảo mật nếu không cẩn
+          thận, mã nguồn có thể trở nên phức tạp với snippet lớn.
+        </div>
+      </div>
+
+      <a href="index.html" class="btn-nav">← Quay lại Bài thực hành Layout</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

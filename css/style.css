@@ -1,0 +1,161 @@
+/* 1. Thiết lập chung */
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Arial";
+}
+
+/* 2. Header & Banner */
+.header-wrapper {
+  height: 120px;
+  background: #b50d0d;
+  width: 100%;
+}
+
+.header {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  float: left;
+}
+
+.logo h1 {
+  line-height: 80px;
+  color: #f1eaeae1;
+  text-transform: upercase;
+  margin: 20;
+}
+
+/* 3. Menu điều hướng */
+.menu ul {
+  float: right;
+  margin: 0;
+  padding: 50px 0 0 0;
+  list-style: none;
+}
+
+.menu li {
+  float: left;
+}
+
+.menu a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #e1fa04;
+}
+
+.menu a:hover {
+  background-color: #690606;
+  border-radius: 5px;
+}
+
+/* 4. Thân trang (Layout 2 cột) */
+.page {
+  width: 1000px;
+  margin: 0 auto;
+  padding: 60px 0 0 0;
+}
+
+.content {
+  float: left;
+  width: 600px;
+}
+
+.sidebar {
+  float: right;
+  width: 260px;
+  background: #f0f0f0;
+  padding: 40px;
+  border-radius: 7px;
+}
+
+/* 5. Chỉnh danh mục (Sidebar) */
+.sidebar h2 {
+  color: #d63012;
+  font-size: 30px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: square; /* Biểu tượng hình vuông */
+}
+
+.sidebar ul li {
+  line-height: 40px;
+  border-bottom: 1px solid #aaabac;
+}
+
+.sidebar a {
+  text-decoration: none;
+  font-size: 17px;
+  color: #ff0000;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+
+/* 6. Bài viết và Nút bấm */
+.post {
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.button a {
+  display: block;
+  float: left;
+  width: 88px;
+  padding: 5px;
+  margin-right: 10px;
+  background: #b50d0d;
+  border-radius: 5px;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* 7. Khu vực 3 cột nổi bật */
+.featured-content {
+  overflow: hidden;
+  width: 1000px;
+  margin: 40px auto;
+}
+
+.column1,
+.column2,
+.column3 {
+  float: left;
+  width: 300px;
+}
+
+.column2 {
+  margin: 0 50px;
+}
+
+/* 8. Footer */
+.footer {
+  height: 50px;
+  padding: 25px 0;
+  background: #b50d0d;
+  clear: both; /* Quan trọng: để footer nằm dưới cùng */
+}
+
+.footer p {
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* Xóa Float */
+.clear {
+  clear: both;
+}

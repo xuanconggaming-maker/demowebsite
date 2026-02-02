@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ví dụ Mã CSS Cơ bản - Học Thiết Kế Web</title>
+    <style>
+      /* CSS NỘI BỘ TỔNG HỢP CÁC VÍ DỤ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        line-height: 1.8;
+        background: #f4f4f4;
+        color: #333;
+      }
+
+      /* Header đồng nhất hệ thống */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 28px;
+      }
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+      .menu li {
+        margin-left: 20px;
+      }
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        font-weight: bold;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      /* 1. Định dạng đoạn văn */
+      .demo-p {
+        font-size: 120%;
+        color: dimgray;
+      }
+
+      /* 2. Thay đổi trường hợp ký tự */
+      .smallcaps {
+        font-variant: small-caps;
+      }
+      .uppercase {
+        text-transform: uppercase;
+      }
+
+      /* 3 & 4. Màu liên kết và xóa gạch chân */
+      .link-demo a {
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .link-demo a:link {
+        color: gray;
+      }
+      .link-demo a:visited {
+        color: green;
+      }
+      .link-demo a:hover {
+        color: purple;
+        text-decoration: underline;
+      }
+      .link-demo a:active {
+        color: teal;
+      }
+
+      /* 5. Tạo nút liên kết */
+      .btn-link:link,
+      .btn-link:visited,
+      .btn-link:hover,
+      .btn-link:active {
+        background-color: green;
+        color: white;
+        padding: 10px 25px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        border-radius: 5px;
+      }
+
+      /* 6. Hộp văn bản quan trọng */
+      .important {
+        border-style: solid;
+        border-width: 5px;
+        border-color: purple;
+        padding: 10px;
+      }
+
+      /* 7. Căn giữa */
+      .center-block {
+        display: block;
+        margin: auto;
+        width: 50%;
+        background: #eee;
+        text-align: center;
+        padding: 10px;
+      }
+      .centertext {
+        text-align: center;
+      }
+
+      /* 8. Điều chỉnh đệm (Padding) */
+      .padding-demo {
+        padding: 40px 25px;
+        background: #fff3f3;
+        border: 1px solid #ffcccc;
+      }
+
+      /* 9. Làm nổi bật hàng trong bảng */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+      }
+      tr:hover {
+        background-color: #ddd;
+      }
+
+      /* 10. Độ mờ hình ảnh */
+      .opacity-img {
+        opacity: 0.5;
+        filter: alpha(opacity=50);
+        transition: 0.3s;
+        width: 200px;
+      }
+      .opacity-img:hover {
+        opacity: 1;
+        filter: alpha(opacity=100);
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 60px;
+      }
+      h2 {
+        color: #b50d0d;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+        margin-top: 40px;
+      }
+      code {
+        background: #eee;
+        padding: 2px 5px;
+        border-radius: 4px;
+        color: #d11;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo"><h1>HỌC THIẾT KẾ WEB</h1></div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="vi-du-css.html">Ví dụ CSS</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h1>10 Ví dụ mã CSS cơ bản cho người mới</h1>
+      <p>
+        CSS là cách tốt nhất để thêm hình ảnh trực quan và áp dụng các thay đổi
+        trên toàn bộ trang mà không cần dùng kiểu nội tuyến.
+      </p>
+
+      <h2>1. Định dạng đoạn văn dễ dàng</h2>
+      <p class="demo-p">
+        Đoạn văn này có kích thước 120% và màu xám đậm (dimgray).
+      </p>
+
+      <h2>2. Thay đổi trường hợp ký tự</h2>
+      <p class="smallcaps">Văn bản này sử dụng chữ hoa nhỏ (small-caps).</p>
+      <p class="uppercase">
+        Văn bản này được ép kiểu viết hoa toàn bộ (uppercase).
+      </p>
+
+      <h2>3 & 4. Màu liên kết và Xóa gạch chân</h2>
+      <div class="link-demo">
+        <a href="#">Đây là một liên kết mẫu</a> (Di chuột vào để thấy màu tím và
+        gạch chân).
+      </div>
+
+      <h2>5. Tạo nút liên kết bằng mã CSS</h2>
+      <a href="#" class="btn-link">Nút Liên Kết Green</a>
+
+      <h2>6. Tạo hộp văn bản quan trọng</h2>
+      <p class="important">
+        Đây là một đoạn văn quan trọng với đường viền màu tím dày 5px.
+      </p>
+
+      <h2>7. Căn giữa các phần tử</h2>
+      <div class="center-block">
+        Hộp này được căn giữa bằng <code>margin: auto</code>.
+      </div>
+      <p class="centertext">
+        Văn bản này được căn giữa bằng <code>text-align: center</code>.
+      </p>
+
+      <h2>8. Điều chỉnh đệm (Padding)</h2>
+      <div class="padding-demo">
+        Hộp này có phần đệm trên/dưới 40px và trái/phải 25px.
+      </div>
+
+      <h2>9. Làm nổi bật các hàng trong bảng</h2>
+      <table>
+        <tr>
+          <th>Ngôn ngữ</th>
+          <th>Vai trò</th>
+        </tr>
+        <tr>
+          <td>HTML</td>
+          <td>Cấu trúc (Xương sống)</td>
+        </tr>
+        <tr>
+          <td>CSS</td>
+          <td>Định dạng (Thẩm mỹ)</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Tương tác (Động)</td>
+        </tr>
+      </table>
+
+      <h2>10. Thay đổi hình ảnh giữa trong suốt và mờ đục</h2>
+      <p>Di chuột vào hình bên dưới để thấy độ mờ chuyển từ 0.5 sang 1.0:</p>
+      <img src="images/tkweb.png" class="opacity-img" alt="Demo Opacity" />
+
+      <div
+        style="margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px"
+      >
+        <a
+          href="index.html"
+          style="text-decoration: none; color: #b50d0d; font-weight: bold"
+          >← Quay lại Bài thực hành Layout chính</a
+        >
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Xuân Công - Website phục vụ mục đích học tập.</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HTML là gì? - Học Thiết Kế Web</title>
+    <style>
+      /* CSS Nội bộ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        line-height: 1.8;
+        background: #fdfdfd;
+        color: #333;
+      }
+
+      /* Header đồng nhất hệ thống */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 28px;
+      }
+
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+
+      .menu li {
+        margin-left: 20px;
+      }
+
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 900px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #b50d0d;
+        font-size: 32px;
+        border-bottom: 3px solid #b50d0d;
+        padding-bottom: 15px;
+        margin-top: 0;
+      }
+
+      h3 {
+        color: #000063;
+        margin-top: 25px;
+      }
+
+      .highlight {
+        background: #fff3f3;
+        padding: 20px;
+        border-left: 5px solid #b50d0d;
+        margin: 20px 0;
+        font-style: italic;
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 60px;
+      }
+
+      /* Nút quay về index */
+      .btn-nav {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 12px 30px;
+        background: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn-nav:hover {
+        background: #000;
+        transform: translateX(-5px);
+      }
+
+      code {
+        background: #eee;
+        padding: 2px 6px;
+        border-radius: 4px;
+        color: #d11;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo">
+          <h1>HỌC THIẾT KẾ WEB</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>HTML là gì?</h2>
+
+      <p>
+        Đầu tiên <strong>HTML là gì?</strong> HTML là từ viết tắt của
+        <code>Hyper Text Markup Language</code>, được sử dụng để tạo các trang
+        web và ứng dụng web. Hãy cùng xem Hyper Text Markup Language và trang
+        Web có nghĩa là gì [cite: 24-26]:
+      </p>
+
+      <h3>1. Hyper Text (Siêu văn bản)</h3>
+      <p>
+        Hay Siêu văn bản đơn giản có nghĩa là “Văn bản trong Văn bản”. Một văn
+        bản có một liên kết bên trong nó, là một siêu văn bản. Bất cứ khi nào
+        bạn nhấp vào một liên kết đưa bạn đến một trang web mới, bạn đã nhấp vào
+        một siêu văn bản. Siêu văn bản là một cách để liên kết hai hoặc nhiều
+        trang web (tài liệu HTML) với nhau.
+      </p>
+
+      <h3>2. Markup Language (Ngôn ngữ đánh dấu)</h3>
+      <p>
+        Hay ngôn ngữ đánh dấu là ngôn ngữ máy tính được sử dụng để áp dụng các
+        quy ước về bố cục và định dạng cho tài liệu văn bản. Ngôn ngữ đánh dấu
+        làm cho văn bản tương tác và năng động hơn. Nó có thể biến văn bản thành
+        hình ảnh, bảng biểu, liên kết, v.v.
+      </p>
+
+      <h3>3. Trang web</h3>
+      <p>
+        Trang web là một tài liệu thường được viết bằng HTML và được dịch bởi
+        trình duyệt web. Một trang web có thể được xác định bằng cách nhập một
+        URL. Một trang Web có thể thuộc loại tĩnh hoặc động. Chỉ với sự trợ giúp
+        của HTML, chúng ta có thể tạo các trang web tĩnh [cite: 147-148].
+      </p>
+
+      <div class="highlight">
+        Do đó, HTML là ngôn ngữ đánh dấu được sử dụng để tạo các trang web hấp
+        dẫn với sự trợ giúp của kiểu dáng và có định dạng đẹp trên trình duyệt
+        web. Một tài liệu HTML được tạo thành từ nhiều thẻ HTML và mỗi thẻ HTML
+        chứa nội dung khác nhau [cite: 27-28].
+      </div>
+
+      <a href="index.html" class="btn-nav">← Quay lại trang Bài thực hành</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Vừ Xuân Công CNTT K11A2</p>
+    </div>
+  </body>
+</html>

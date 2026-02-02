@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lộ Trình Học Tập - Xuân Công Web</title>
+    <style>
+      /* CSS nội bộ */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        line-height: 1.8;
+        background: #fdfdfd;
+        color: #333;
+      }
+
+      /* Header đồng bộ */
+      .header-wrapper {
+        height: 120px;
+        background: #b50d0d;
+        width: 100%;
+      }
+      .header {
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+      .logo h1 {
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 28px;
+      }
+      .menu ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+      }
+      .menu li {
+        margin-left: 20px;
+      }
+      .menu a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 10px 15px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+      .menu a:hover {
+        background-color: #690606;
+        border-radius: 5px;
+      }
+
+      /* Nội dung chính */
+      .container {
+        width: 1000px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      h2 {
+        color: #b50d0d;
+        border-bottom: 2px solid #b50d0d;
+        padding-bottom: 10px;
+        margin-top: 35px;
+      }
+
+      .roadmap {
+        position: relative;
+        padding-left: 30px;
+        border-left: 3px solid #eee;
+        margin: 30px 0;
+      }
+      .step {
+        margin-bottom: 30px;
+        position: relative;
+      }
+      .step::before {
+        content: "";
+        position: absolute;
+        left: -38px;
+        top: 10px;
+        width: 12px;
+        height: 12px;
+        background: #b50d0d;
+        border-radius: 50%;
+        border: 4px solid #fff;
+        box-shadow: 0 0 0 2px #b50d0d;
+      }
+
+      .resource-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-top: 20px;
+      }
+      .resource-card {
+        background: #fffcfc;
+        border: 1px solid #ffebeb;
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      .footer {
+        background: #b50d0d;
+        color: #ffffff;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 60px;
+      }
+      .btn-nav {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 30px;
+        background: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-wrapper">
+      <div class="header">
+        <div class="logo"><h1>HỌC THIẾT KẾ WEB</h1></div>
+        <div class="menu">
+          <ul>
+            <li><a href="home.html">Trang chủ</a></li>
+            <li><a href="index.html">Bài tập</a></li>
+            <li><a href="html-co-ban.html">HTML</a></li>
+            <li><a href="css-can-ban.html">CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h1>Lộ Trình Trở Thành Web Developer</h1>
+      <p>
+        Để xây dựng những website chuyên nghiệp, bạn cần nắm vững bộ ba quyền
+        lực: HTML, CSS và JavaScript[cite: 39, 102]. Dưới đây là lộ trình cơ
+        bản.
+      </p>
+
+      <div class="roadmap">
+        <div class="step">
+          <h3>Bước 1: HTML - Xương sống trang web</h3>
+          <p>
+            Học cách sử dụng các thẻ để xây dựng cấu trúc, nội dung và định dạng
+            cơ bản như heading, paragraph, table, và image [cite: 26-28].
+          </p>
+        </div>
+        <div class="step">
+          <h3>Bước 2: CSS - Diện mạo & Thẩm mỹ</h3>
+          <p>
+            Sử dụng ngôn ngữ biểu định kiểu để trang trí, điều chỉnh màu sắc,
+            font chữ, bố cục và hiệu ứng hình ảnh [cite: 30, 34-35].
+          </p>
+        </div>
+        <div class="step">
+          <h3>Bước 3: JavaScript - Tương tác & Động</h3>
+          <p>
+            Thêm các hiệu ứng động, xử lý dữ liệu người dùng và tạo ra trải
+            nghiệm web mượt mà[cite: 39, 116, 220].
+          </p>
+        </div>
+      </div>
+
+      <h2>Tài nguyên tham khảo</h2>
+      <div class="resource-grid">
+        <div class="resource-card">
+          <h4>W3Schools</h4>
+          <p>
+            Nơi tốt nhất để bắt đầu học cú pháp và thực hành trực tiếp[cite:
+            105, 184].
+          </p>
+        </div>
+        <div class="resource-card">
+          <h4>MDN Web Docs</h4>
+          <p>
+            Tài liệu kỹ thuật chuyên sâu và đầy đủ nhất về các tiêu chuẩn web.
+          </p>
+        </div>
+      </div>
+
+      <a href="index.html" class="btn-nav">← Xem Bài thực hành số 2</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Sinh Viên Xuân Công - Website phục vụ mục đích học tập.</p>
+    </div>
+  </body>
+</html>
